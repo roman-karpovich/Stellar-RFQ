@@ -8,7 +8,7 @@ This example uses [Kanatoko](https://crates.io/crates/kanatoko) to run the curre
 | 100 XLM Dutch listing after 3½ days | Ask falls from 50 to 45 USDC. The fee is 0.045 USDC. |
 | Remaining 500 XLM of the RFQ | Same price and fee as the first fill. The final assertions check both recipients’ balances. |
 
-The testnet oracle returns a fixed price and stamps each read with the current time. Advancing the clock therefore cannot exercise stale-price rejection. The test uses a local signing key and the frozen Protocol 30 [testnet fixture](fixtures/testnet-blend.json) from ledger 5648538.
+The testnet oracle returns a fixed price and stamps each read with the current time. Advancing the clock therefore cannot exercise stale-price rejection. The test uses a local signing key and the frozen Protocol 30 [testnet fixture](fixtures/testnet-blend.json) from ledger 5898614.
 
 [Read the Rust assertions](tests/testnet_blend.rs#L120).
 

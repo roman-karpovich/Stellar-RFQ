@@ -2,8 +2,8 @@
   "schema_version": 2,
   "ledger_snapshot": {
     "protocol_version": 30,
-    "sequence_number": 5648538,
-    "timestamp": 1794266332,
+    "sequence_number": 5898614,
+    "timestamp": 1795516712,
     "network_id": "cee0302d59844d32bdca915c8203dd44b33fbb7edc19051ea37abedf28ecd472",
     "base_reserve": 5000000,
     "min_persistent_entry_ttl": 120960,
@@ -12,12 +12,12 @@
     "ledger_entries": [
       {
         "entry": {
-          "last_modified_ledger_seq": 5647520,
+          "last_modified_ledger_seq": 5898299,
           "data": {
             "account": {
               "account_id": "GATALTGTWIOT6BUDBCZM3Q4OQ4BO2COLOAZ7IYSKPLC2PMSOPPGF5V56",
-              "balance": "199296848507",
-              "seq_num": "3289944951081",
+              "balance": "199296165307",
+              "seq_num": "3289944951935",
               "num_sub_entries": 0,
               "inflation_dest": null,
               "flags": 0,
@@ -38,8 +38,8 @@
                       "ext": {
                         "v3": {
                           "ext": "v0",
-                          "seq_ledger": 5647520,
-                          "seq_time": "1794261242"
+                          "seq_ledger": 5898299,
+                          "seq_time": "1795515137"
                         }
                       }
                     }
@@ -173,7 +173,7 @@
           },
           "ext": "v0"
         },
-        "live_until": 6132261
+        "live_until": 6379618
       },
       {
         "entry": {
@@ -193,11 +193,11 @@
           },
           "ext": "v0"
         },
-        "live_until": 6132261
+        "live_until": 6379618
       },
       {
         "entry": {
-          "last_modified_ledger_seq": 5645286,
+          "last_modified_ledger_seq": 5888454,
           "data": {
             "contract_data": {
               "ext": "v0",
@@ -337,7 +337,7 @@
           },
           "ext": "v0"
         },
-        "live_until": 5766245
+        "live_until": 6009413
       },
       {
         "entry": {
@@ -513,7 +513,7 @@
           },
           "ext": "v0"
         },
-        "live_until": 8468435
+        "live_until": 8837665
       },
       {
         "entry": {
@@ -544,7 +544,7 @@
           },
           "ext": "v0"
         },
-        "live_until": 6132371
+        "live_until": 6382448
       },
       {
         "entry": {
@@ -584,12 +584,12 @@
     "AAAAAAAAAACj9r29DHbmwgdd5rY5+hUmGtFVn6EOPjr94IUthZBfCA==",
     "AAAAAAAAAADx7I5EzGt/h91v0GAuXUJ10a8QMTafLICMMibgyTDGrg==",
     "AAAABgAAAAAAAAAAJgXM07IdPwaDCLLNw46HAu0Jy3Az9GJKesWnsk57zF4AAAAVUJZFYsR1sEAAAAAA",
-    "AAAABgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAABQAAAAB",
-    "AAAABgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAABQAAAAB",
-    "AAAABgAAAAEgItVuCrpkUW9uYmBNKWIyvoZP/fuE1YYT50I8rOArKAAAABAAAAABAAAAAgAAAA8AAAAJQWxsb3dhbmNlAAAAAAAAEQAAAAEAAAACAAAADwAAAARmcm9tAAAAEgAAAAAAAAAAhLScTlEWBs0ZNYvSEG+ZYeGOFWv2Xo7P7ffXZHm79TIAAAAPAAAAB3NwZW5kZXIAAAAAEgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAA=",
+    "AAAABgAAAAEas8U6bCx0tA0X7AY4S3BZ+UFMUEKzNTceUJlDG8TmgQAAABQAAAAB",
+    "AAAABgAAAAEgItVuCrpkUW9uYmBNKWIyvoZP/fuE1YYT50I8rOArKAAAABAAAAABAAAAAgAAAA8AAAAJQWxsb3dhbmNlAAAAAAAAEQAAAAEAAAACAAAADwAAAARmcm9tAAAAEgAAAAAAAAAAhLScTlEWBs0ZNYvSEG+ZYeGOFWv2Xo7P7ffXZHm79TIAAAAPAAAAB3NwZW5kZXIAAAAAEgAAAAEas8U6bCx0tA0X7AY4S3BZ+UFMUEKzNTceUJlDG8TmgQAAAAA=",
     "AAAABgAAAAEy5UdY6TTpWkgMa5Ynn40nB6DVtIENURIwKi566nmGbgAAAA8AAAAJdGltZXN0YW1wAAAAAAAAAA==",
-    "AAAABgAAAAHXkotywnA8z+r365/0701QSlWouXn8m0UOoshCtNHOYQAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAQ==",
-    "AAAABgAAAAHXkotywnA8z+r365/0701QSlWouXn8m0UOoshCtNHOYQAAABAAAAABAAAAAgAAAA8AAAAJQWxsb3dhbmNlAAAAAAAAEQAAAAEAAAACAAAADwAAAARmcm9tAAAAEgAAAAAAAAAA8eyORMxrf4fdb9BgLl1CddGvEDE2nyyAjDIm4Mkwxq4AAAAPAAAAB3NwZW5kZXIAAAAAEgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAA="
+    "AAAABgAAAAHXkotywnA8z+r365/0701QSlWouXn8m0UOoshCtNHOYQAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAARqzxTpsLHS0DRfsBjhLcFn5QUxQQrM1Nx5QmUMbxOaBAAAAAQ==",
+    "AAAABgAAAAHXkotywnA8z+r365/0701QSlWouXn8m0UOoshCtNHOYQAAABAAAAABAAAAAgAAAA8AAAAJQWxsb3dhbmNlAAAAAAAAEQAAAAEAAAACAAAADwAAAARmcm9tAAAAEgAAAAAAAAAA8eyORMxrf4fdb9BgLl1CddGvEDE2nyyAjDIm4Mkwxq4AAAAPAAAAB3NwZW5kZXIAAAAAEgAAAAEas8U6bCx0tA0X7AY4S3BZ+UFMUEKzNTceUJlDG8TmgQAAAAA=",
+    "AAAABgAAAAHgsSW8Z7K94s73U1Ns5tlZsRqGkSiVEF7txEBhHxNpOAAAABQAAAAB"
   ],
   "report": {
     "discovery_rounds": 2,
@@ -598,13 +598,13 @@
     "final_replay_rpc_reads": 0
   },
   "provenance": {
-    "rpc_origin": "https://soroban-rpc.testnet.stellar.gateway.fm",
+    "rpc_origin": "https://soroban-testnet.stellar.org",
     "network_passphrase": "Test SDF Network ; September 2015",
-    "ledger_sequence": 5648538,
-    "ledger_hash": "62be8c1020584c4763928ce324ea21f1802d6beff3d42d44eababfc3df960fab",
+    "ledger_sequence": 5898614,
+    "ledger_hash": "ed413cb4ff096fcc53a8b80ee133840d2c3b98a3fa5ea71de8c247640686a276",
     "protocol_version": 30
   },
-  "ledger_digest": "f2f80623f721b85b724c3cf8c758def1adce2df24e7a2f9be430ffac597b2b8c",
-  "inventory_digest": "becf672bd643bacf8909a21346ae20f36b2a3596aa8ab00ad7e9caef7bdb4989",
-  "canonical_digest": "fe44d7eb186504fe0a15c23bc50ac1d85bfb2acb77559f872d7513b8c7e7c80f"
+  "ledger_digest": "f4d83f3fdbb533d1592de3d837cb544457a8892e4ca24d691be9633125c05977",
+  "inventory_digest": "20b9ff648783dee8358f35c1a1a2d359305a6256a2fa08ba438f52f8a6503b9b",
+  "canonical_digest": "adcd9f96456c9bf77f972c9220c6476723dce1e681bd5040404fd5ec4f238d6a"
 }
